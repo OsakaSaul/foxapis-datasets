@@ -2,9 +2,9 @@
 
 One recent US trademark application listed on a FoxAPIs class page. A mark filed in several classes can appear once per class.
 
-| File | Rows (built 2026-11-27) |
+| File | Rows (built 2026-11-30) |
 |---|---|
-| `trademark-filings-by-class-current.csv` | 4,935 |
+| `trademark-filings-by-class-current.csv` | 4,885 |
 
 **Browse it:** https://foxapis.com/trademarks/
 Need one record on request, from code? [Brand record API](https://foxapis.com/api/brand-record/).

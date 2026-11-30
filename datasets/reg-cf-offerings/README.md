@@ -2,9 +2,9 @@
 
 One Regulation Crowdfunding offering listed on a FoxAPIs state page.
 
-| File | Rows (built 2026-11-27) |
+| File | Rows (built 2026-11-30) |
 |---|---|
-| `reg-cf-offerings-current.csv` | 77 |
+| `reg-cf-offerings-current.csv` | 74 |
 
 **Browse it:** https://foxapis.com/crowdfunding/
 Need one record on request, from code? [Crowdfunding record API](https://foxapis.com/api/crowdfunding-record/).

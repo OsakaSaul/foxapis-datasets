@@ -1,4 +1,5 @@
 filed_date,state,issuer,intermediary,target_usd,maximum_usd,deadline,page_note,sec_filing_url,listed_on
+2026-11-27,California,Woodson Spirits Inc,Wefunder,50000,1235000,2027-04-30,,https://www.sec.gov/Archives/edgar/data/2145971/000214597126000001/0002145971-26-000001-index.htm,https://foxapis.com/crowdfunding/california/
 2026-11-25,Florida,Broth Bomb LLC,Wefunder,20000,120000,2027-04-30,,https://www.sec.gov/Archives/edgar/data/2166356/000216635626000001/0002166356-26-000001-index.htm,https://foxapis.com/crowdfunding/florida/
 2026-11-24,Florida,"BEQUEST ASSET MANAGEMENT, LLC",Wefunder,10000,5000000,2027-04-30,,https://www.sec.gov/Archives/edgar/data/2160920/000216092026000002/0002160920-26-000002-index.htm,https://foxapis.com/crowdfunding/florida/
 2026-11-24,New York,sGold Technology Inc.,OpenDeal,50000,1500000,2027-03-24,,https://www.sec.gov/Archives/edgar/data/2153100/000215310026000001/0002153100-26-000001-index.htm,https://foxapis.com/crowdfunding/new-york/
@@ -18,4 +19,3 @@ filed_date,state,issuer,intermediary,target_usd,maximum_usd,deadline,page_note,s
 2026-11-13,California,"Simplify Genomics, Inc.",PicMii Crowdfunding,10000,5000000,2027-03-30,,https://www.sec.gov/Archives/edgar/data/2040505/000204050526000003/0002040505-26-000003-index.htm,https://foxapis.com/crowdfunding/california/
 2026-11-12,Florida,"Solar Development Group, LLC",Climatize Earth,125000,145000,2027-02-10,This issuer has 8 offerings on file this year; check its filings for later changes.,https://www.sec.gov/Archives/edgar/data/2137687/000213768726000011/0002137687-26-000011-index.htm,https://foxapis.com/crowdfunding/florida/
 2026-11-05,California,"Paraland Realms, Inc.",PicMii Crowdfunding,75000,500000,2027-02-28,,https://www.sec.gov/Archives/edgar/data/2163324/000216332426000001/0002163324-26-000001-index.htm,https://foxapis.com/crowdfunding/california/
-2026-11-05,California,"Agent Lift, Inc.",Wefunder,10000,124000,2027-04-30,,https://www.sec.gov/Archives/edgar/data/2162792/000216279226000002/0002162792-26-000002-index.htm,https://foxapis.com/crowdfunding/california/

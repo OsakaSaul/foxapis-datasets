@@ -4,10 +4,10 @@ One layoff or closure notice published by a US state under the WARN Act or the s
 
 ## Files
 
-| File | Rows (built 2026-11-26) |
+| File | Rows (built 2026-11-30) |
 |---|---|
-| `warn-layoff-notices-12-months.csv` / `.parquet` | 2,055 |
-| `warn-layoff-notices-last-7-days.csv` / `.parquet` | 2 |
+| `warn-layoff-notices-12-months.csv` / `.parquet` | 2,052 |
+| `warn-layoff-notices-last-7-days.csv` / `.parquet` | 0 |
 
 Rows are chosen by `notice_date`. Newest record in this build: 2026-11-20. Rebuilt weekly.
 

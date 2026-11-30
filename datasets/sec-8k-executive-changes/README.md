@@ -4,12 +4,12 @@ One officer or director joining or leaving, as a company reported it in an 8-K (
 
 ## Files
 
-| File | Rows (built 2026-11-26) |
+| File | Rows (built 2026-11-30) |
 |---|---|
-| `sec-8k-executive-changes-12-months.csv` / `.parquet` | 9,908 |
-| `sec-8k-executive-changes-last-7-days.csv` / `.parquet` | 216 |
+| `sec-8k-executive-changes-12-months.csv` / `.parquet` | 9,924 |
+| `sec-8k-executive-changes-last-7-days.csv` / `.parquet` | 147 |
 
-Rows are chosen by `filed_date`. Newest record in this build: 2026-11-25. Rebuilt weekly.
+Rows are chosen by `filed_date`. Newest record in this build: 2026-11-27. Rebuilt weekly.
 
 ## Source and terms
 

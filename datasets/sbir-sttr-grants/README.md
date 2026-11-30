@@ -4,12 +4,12 @@ One SBIR or STTR award record from US federal award data.
 
 ## Files
 
-| File | Rows (built 2026-11-26) |
+| File | Rows (built 2026-11-30) |
 |---|---|
-| `sbir-sttr-grants-12-months.csv` / `.parquet` | 1,283 |
-| `sbir-sttr-grants-last-7-days.csv` / `.parquet` | 0 |
+| `sbir-sttr-grants-12-months.csv` / `.parquet` | 1,291 |
+| `sbir-sttr-grants-last-7-days.csv` / `.parquet` | 3 |
 
-Rows are chosen by `award_date`. Newest record in this build: 2026-11-16. Rebuilt weekly.
+Rows are chosen by `award_date`. Newest record in this build: 2026-11-25. Rebuilt weekly.
 
 ## Source and terms
 
