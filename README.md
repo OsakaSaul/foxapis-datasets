@@ -7,10 +7,10 @@ more are CSV snapshots of what our public pages list.
 
 | Dataset | One row is | Card and sample | Need it live, filtered or per company? |
 |---|---|---|---|
-| Private raises (SEC Form D) | one Form D notice | [card](datasets/form-d-private-raises/) | [Form D API](https://foxapis.com/free/free-sec-form-d-api/) |
-| WARN layoff notices | one state notice | [card](datasets/warn-layoff-notices/) | [WARN API](https://foxapis.com/free/free-warn-layoff-notices-api/) |
-| Executive changes (SEC 8-K) | one officer or director joining or leaving | [card](datasets/sec-8k-executive-changes/) | [Executive changes API](https://foxapis.com/free/free-sec-executive-changes-api/) |
-| SBIR and STTR awards | one award record, without recipient names | [card](datasets/sbir-sttr-grants/) | [SBIR grants API](https://foxapis.com/free/free-sbir-grants-api/) |
+| Private raises (SEC Form D) | one Form D notice | [card](datasets/form-d-private-raises/) | [Form D API](https://foxapis.com/free/free-sec-form-d-api/?ref=gh-datasets) |
+| WARN layoff notices | one state notice | [card](datasets/warn-layoff-notices/) | [WARN API](https://foxapis.com/free/free-warn-layoff-notices-api/?ref=gh-datasets) |
+| Executive changes (SEC 8-K) | one officer or director joining or leaving | [card](datasets/sec-8k-executive-changes/) | [Executive changes API](https://foxapis.com/free/free-sec-executive-changes-api/?ref=gh-datasets) |
+| SBIR and STTR awards | one award record, without recipient names | [card](datasets/sbir-sttr-grants/) | [SBIR grants API](https://foxapis.com/free/free-sbir-grants-api/?ref=gh-datasets) |
 
 ## Snapshots of public pages (CSV)
 
@@ -19,10 +19,10 @@ these are **not complete extracts**.
 
 | Dataset | One row is | Card and sample | Browse | Need one record from code? |
 |---|---|---|---|---|
-| Federal contract awards | one listed award, without the recipient's name | [card](datasets/federal-contract-awards/) | [contracts](https://foxapis.com/contracts/) | [Contract award API](https://foxapis.com/api/contract-award/) |
-| Trademark applications by class | one listed application (owner city only) | [card](datasets/trademark-filings-by-class/) | [trademarks](https://foxapis.com/trademarks/) | [Brand record API](https://foxapis.com/api/brand-record/) |
-| Newly IRS-recognized nonprofits | one listed ruling, by state | [card](datasets/new-irs-recognized-nonprofits/) | [new nonprofits](https://foxapis.com/nonprofits/new/) | [Nonprofit check API](https://foxapis.com/api/research/nonprofit_vet/) |
-| Reg CF offerings | one listed offering | [card](datasets/reg-cf-offerings/) | [crowdfunding](https://foxapis.com/crowdfunding/) | [Crowdfunding record API](https://foxapis.com/api/crowdfunding-record/) |
+| Federal contract awards | one listed award, without the recipient's name | [card](datasets/federal-contract-awards/) | [contracts](https://foxapis.com/contracts/?ref=gh-datasets) | [Contract award API](https://foxapis.com/api/contract-award/?ref=gh-datasets) |
+| Trademark applications by class | one listed application (owner city only) | [card](datasets/trademark-filings-by-class/) | [trademarks](https://foxapis.com/trademarks/?ref=gh-datasets) | [Brand record API](https://foxapis.com/api/brand-record/?ref=gh-datasets) |
+| Newly IRS-recognized nonprofits | one listed ruling, by state | [card](datasets/new-irs-recognized-nonprofits/) | [new nonprofits](https://foxapis.com/nonprofits/new/?ref=gh-datasets) | [Nonprofit check API](https://foxapis.com/api/research/nonprofit_vet/?ref=gh-datasets) |
+| Reg CF offerings | one listed offering | [card](datasets/reg-cf-offerings/) | [crowdfunding](https://foxapis.com/crowdfunding/?ref=gh-datasets) | [Crowdfunding record API](https://foxapis.com/api/crowdfunding-record/?ref=gh-datasets) |
 | Vendor status incidents | one incident from a vendor's own status page | [card](datasets/vendor-status-incidents/) | [status pages](https://foxplug.com/status/) | no API |
 
 ## What is left out
