@@ -1,21 +1,21 @@
 started_date,tool,incident_title,impact_label_from_vendor,resolved_after,components,vendor_report_url,listed_on
-2026-11-30,Twilio,SMS Delivery Status From Twilio Short-Codes to US/CA Carriers,minor,not marked resolved when we read it,"SMS Short Code, North America",https://stspg.io/vdwr1j4yrd4n,https://foxplug.com/status/twilio
-2026-11-30,Twilio,SMS Delivery Status From Twilio Toll-Free to US/CA Carriers,minor,not marked resolved when we read it,"SMS Toll-Free, North America",https://stspg.io/v0xpv34hk838,https://foxplug.com/status/twilio
-2026-11-30,Twilio,Unable to Add Funds via Console,minor,not marked resolved when we read it,Billing,https://stspg.io/ts4hlyv4yxbl,https://foxplug.com/status/twilio
-2026-11-30,Twilio,Retroactive Incident Impacting SMS Delivery Receipt Delays from Twilio to Multiple Networks in Australia,no impact label,marked resolved at once,,https://stspg.io/rpc3d4w718wy,https://foxplug.com/status/twilio
-2026-11-30,Twilio,Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt,minor,not marked resolved when we read it,"Voice, Middle East & Africa",https://stspg.io/mk7xr8wvfwgz,https://foxplug.com/status/twilio
-2026-11-30,Twilio,SMS Delivery Delays from Twilio to 1&1 Germany,minor,not marked resolved when we read it,"SMS, Europe",https://stspg.io/kylzykk72g95,https://foxplug.com/status/twilio
-2026-11-30,Twilio,SMS Delivery Status From Twilio Long-Codes to US/CA Carriers,minor,not marked resolved when we read it,"SMS Long Code, North America",https://stspg.io/9nd2fns7kj1h,https://foxplug.com/status/twilio
-2026-11-30,Twilio,Intermittent Delays Loading Messaging Insights in US1,minor,4 h 21 min,Messaging Insights,https://stspg.io/9cjn5s26dn78,https://foxplug.com/status/twilio
-2026-11-30,Twilio,Voice Call Audio Degradation from Multiple Networks to Twilio United Kingdom,no impact label,marked resolved at once,,https://stspg.io/3s69b9jqdc6j,https://foxplug.com/status/twilio
-2026-11-30,Sinch,Delivery Issue Germany - 1&1,minor,not marked resolved when we read it,SMS - EMEA,https://stspg.io/nqhqxw9dtbbk,https://foxplug.com/status/sinch
-2026-11-30,Sinch,Delivery Issue Reunion - Altice,minor,58 minutes,SMS - EMEA,https://stspg.io/klhr5xjs5byn,https://foxplug.com/status/sinch
-2026-11-30,Sinch,Delivery Issue - United States,minor,not marked resolved when we read it,SMS - US - ShortCode and SMS - US - Toll Free,https://stspg.io/6x3l9lkzwvpd,https://foxplug.com/status/sinch
-2026-11-30,Scaleway,[Billing] - Service instability,minor,not marked resolved when we read it,Billing,https://stspg.io/kfdygkt0glc6,https://foxplug.com/status/scaleway
-2026-11-30,OpenAI,Elevated errors when loading or resuming conversations in ChatGPT Work and Codex,minor,marked resolved at once,,https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0,https://foxplug.com/status/openai
-2026-11-30,Mailgun,Elevated Delivery Times to Yahoo EU,minor,1 h 33 min,Outbound Delivery,https://stspg.io/cbyy0blf9lgj,https://foxplug.com/status/mailgun
-2026-11-30,Harness,Minor Degradation in UI Execution Graph - Prod3,minor,not marked resolved when we read it,Continuous Delivery - Next Generation (CDNG) and Cloud Cost Management (CCM),https://stspg.io/3xlngw35zv7c,https://foxplug.com/status/harness
-2026-11-30,Expo,Increased session failure rates for Expo Simulators,minor,1 h 0 min,EAS Simulator,https://stspg.io/syln9j10jbkv,https://foxplug.com/status/expo
-2026-11-30,Cursor,Origin Webhooks and PR Page Impacted,minor,not marked resolved when we read it,Origin,https://status.cursor.com/incidents/ps_5cb862f6c27e93ae,https://foxplug.com/status/cursor
-2026-11-30,Cloudflare,R2 elevated 500 errors,minor,6 h 41 min,R2,https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0,https://foxplug.com/status/cloudflare
-2026-11-30,Cloudflare,"Network Performance Issues in Paris, France",minor,5 minutes,,https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz,https://foxplug.com/status/cloudflare
+2026-12-07,Twilio,SMS Delivery Delays from Twilio to BSNL India,minor,4 h 6 min,"SMS, APAC",https://stspg.io/qdwkwhd02lw4,https://foxplug.com/status/twilio
+2026-12-07,Twilio,SMS Delivery Delays from Twilio to Airtel Nigeria,minor,5 h 59 min,"SMS, Middle East & Africa",https://stspg.io/nw3dgnssxp1j,https://foxplug.com/status/twilio
+2026-12-07,Twilio,New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues,minor,not marked resolved when we read it,PHONE NUMBERS,https://stspg.io/b0jtf2vjtzkn,https://foxplug.com/status/twilio
+2026-12-07,Twilio,Voice Call Failures from Twilio Phone Numbers to Romania,minor,not marked resolved when we read it,"Voice, Europe",https://stspg.io/5jy8z2wghdkn,https://foxplug.com/status/twilio
+2026-12-07,Sinch,Delivery Issue Reunion & Mayotte - Orange,minor,not marked resolved when we read it,SMS - EMEA,https://stspg.io/97xhgdnflkk2,https://foxplug.com/status/sinch
+2026-12-07,Scaleway,[Dedibox] - Loss of RPN Connectivity - DC5 - Room 1 - Rack C54,minor,54 minutes,Dedibox and DC5,https://stspg.io/wfqb8pkmn25b,https://foxplug.com/status/scaleway
+2026-12-07,OpenAI,Elevated errors with ChatGPT conversations,minor,14 h 35 min,,https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6,https://foxplug.com/status/openai
+2026-12-07,Notion,Degraded service for some customers,no impact label,39 minutes,,https://www.notion-status.com/incidents/01M98XBPQE3EQYQ80GDEH3B590,https://foxplug.com/status/notion
+2026-12-07,Linear,Problem creating issues,minor,20 minutes,,https://linearstatus.com/incidents/01M97YGG39JYESHG2YY9BAJ8YR,https://foxplug.com/status/linear
+2026-12-07,GitHub,Disruption with GitHub Actions,critical,not marked resolved when we read it,Actions and Pages,https://stspg.io/cnznxb68y8n8,https://foxplug.com/status/github
+2026-12-07,Fly.io,API service disruption,minor,44 minutes,,https://status.flyio.net/incidents/01M97EV7WDERQWBQFRSKZHXV73,https://foxplug.com/status/fly-io
+2026-12-07,Cursor,Degraded performance affecting Grok models,minor,31 minutes,Grok Build: Automations and Grok Build: Cloud Agents,https://status.cursor.com/incidents/ps_b8d31b3ae0d081ee,https://foxplug.com/status/cursor
+2026-12-07,Cursor,Gmail connector errors in Grok Bot,no impact label,not marked resolved when we read it,Grok Bot,https://status.cursor.com/incidents/ps_af5fc9e39d093d61,https://foxplug.com/status/cursor
+2026-12-07,Cursor,Bugbot reviews delayed or not completing,major,1 h 24 min,Grok Build: Review Agents,https://status.cursor.com/incidents/ps_45bb55f3127cb516,https://foxplug.com/status/cursor
+2026-12-07,Cloudflare,Degraded R2 download performance in Western North America,minor,28 minutes,R2,https://www.cloudflarestatus.com/incidents/wwzyc199f9ae,https://foxplug.com/status/cloudflare
+2026-12-07,Cloudflare,Cloudflare Network Interconnect Performance Issues,minor,1 h 53 min,"Paris, France - (CDG)",https://www.cloudflarestatus.com/incidents/sx0zydi694sa,https://foxplug.com/status/cloudflare
+2026-12-07,Claude,Elevated errors for multiple models,critical,51 minutes,claude.ai and Claude API (api.anthropic.com),https://stspg.io/cqvbn61lxbwh,https://foxplug.com/status/claude
+2026-12-07,Adapty,We're experiencing an elevated level of errors and are currently looking into the issue.,minor,39 minutes,API,https://stspg.io/m2mpgfv1r1z8,https://foxplug.com/status/adapty
+2026-12-06,Twilio,Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States,minor,8 h 53 min,"Voice, North America",https://stspg.io/9zcnpyrkjgdq,https://foxplug.com/status/twilio
+2026-12-06,Sinch,Delivery Issue Australia - Vodafone,minor,1 h 16 min,SMS - APAC,https://stspg.io/hxlfn5fcvqg1,https://foxplug.com/status/sinch

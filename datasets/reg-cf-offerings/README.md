@@ -2,7 +2,7 @@
 
 One Regulation Crowdfunding offering listed on a FoxAPIs state page.
 
-| File | Rows (built 2026-11-30) |
+| File | Rows (built 2026-12-07) |
 |---|---|
 | `reg-cf-offerings-current.csv` | 74 |
 

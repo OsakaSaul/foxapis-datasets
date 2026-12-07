@@ -4,12 +4,12 @@ One Form D or Form D/A notice of a private offering.
 
 ## Files
 
-| File | Rows (built 2026-11-30) |
+| File | Rows (built 2026-12-07) |
 |---|---|
-| `form-d-private-raises-12-months.csv` / `.parquet` | 62,991 |
-| `form-d-private-raises-last-7-days.csv` / `.parquet` | 857 |
+| `form-d-private-raises-12-months.csv` / `.parquet` | 63,117 |
+| `form-d-private-raises-last-7-days.csv` / `.parquet` | 1,181 |
 
-Rows are chosen by `filed_date`. Newest record in this build: 2026-11-27. Rebuilt weekly.
+Rows are chosen by `filed_date`. Newest record in this build: 2026-12-04. Rebuilt weekly.
 
 ## Source and terms
 
