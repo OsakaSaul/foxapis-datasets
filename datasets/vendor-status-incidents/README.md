@@ -2,9 +2,9 @@
 
 One incident a software vendor posted on its own official status page, as listed on a FoxPlug status page.
 
-| File | Rows (built 2026-12-07) |
+| File | Rows (built 2026-12-15) |
 |---|---|
-| `vendor-status-incidents-current.csv` | 1,766 |
+| `vendor-status-incidents-current.csv` | 1,884 |
 
 **Browse it:** https://foxplug.com/status/
 There is no API for this data.
