@@ -1,21 +1,21 @@
 state,company,city,county,notice_date,effective_date,employees_affected,notice_type,permanence,industry,notice_url
-NC,"Heron Therapeutics, Inc.",Cary,Wake,2026-12-01,2027-01-30,60,layoff,permanent,,https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-summary-list-2026
-NJ,Securitas Security Services,Parsippany,,2026-12-01,,106,,,,https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx
-OR,Keystone RV Company,"Goshen, IN",,2026-12-01,,353,layoff,,,https://ccwd.hecc.oregon.gov/Layoff/WARN
-PA,"ITG Cigars, Inc",McAdoo,Schuylkill,2026-12-01,2027-02-01,53,closure,,,https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices
-TN,Genera Energy INC,,Monroe,2026-12-01,,177,,,,https://www.tn.gov/content/dam/tn/workforce/documents/warn/Genera-Energy.pdf
-TN,Genera Energy INC,,Monroe,2026-12-01,2026-12-18,59,,,,https://www.tn.gov/content/dam/tn/workforce/documents/warn/Genera-Energy.pdf
-VA,Leidos,Ashburn,,2026-12-01,2026-12-23,84,layoff,,,https://www.virginiaworks.gov/warn-notices
-CA,"Chapala Berry Farms, Inc.",Watsonville,Santa Cruz,2026-12-02,2027-01-31,228,closure,permanent,11 Agriculture Forestry Fishing Hunting,https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx
-CA,Menzies Aviation,Los Angeles,Los Angeles,2026-12-02,2027-01-31,40,layoff,permanent,48-49 Transportation and Warehousing,https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx
-CA,Roseville Facial Plastic Surgery,Roseville,Placer,2026-12-02,2027-01-29,4,closure,permanent,62 Healthcare and Social Assistance,https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx
-GA,Flock,,,2026-12-02,,391,,,,https://www.tcsg.edu/warn-public-view/
-IA,"Ideal Energy, LLC",Fairfield,Jefferson,2026-12-02,2026-12-03,34,layoff,,Utilities,https://workforce.iowa.gov/employers/resources/warn/notices
-VA,James River Insurance,Richmond,,2026-12-02,2027-01-30,17,layoff,,,https://www.virginiaworks.gov/warn-notices
-VA,James River Insurance,Richmond,,2026-12-02,2027-01-30,25,layoff,,,https://www.virginiaworks.gov/warn-notices
-WA,Milgard Windows and Doors,Fife,,2026-12-02,2027-02-12,131,layoff,permanent,,https://fortress.wa.gov/esd/file/WARN
-WA,SSP America,Seattle,,2026-12-02,2027-01-31,70,layoff,temporary,,https://fortress.wa.gov/esd/file/WARN
-IA,"Andrson Regional Manufacturing, Inc",Dubuque,Dubuque,2026-12-03,2027-01-30,53,layoff,,Manufacturing,https://workforce.iowa.gov/employers/resources/warn/notices
-MD,"Enterprise Community Partners, Inc.",,Baltimore City,2026-12-03,,292,layoff,permanent,813319,https://labor.maryland.gov/employment/warn.shtml
-OR,The Kroger Company,"Cincinnati, OH",,2026-12-03,,4,layoff,,,https://ccwd.hecc.oregon.gov/Layoff/WARN
-FL,Pella’s CWS-SF LLC,MEDLEY,,2026-12-04,2026-12-03,75,,,Manufacturing,https://reactwarn.floridajobs.org/WarnList/Records?year=2026
+TN,"Franke Foodservice System, Inc.",,Lincoln,2026-12-07,2027-02-03,92,,,,https://www.tn.gov/content/dam/tn/workforce/documents/warn/Franke-Foodservice-System.pdf
+WA,"Blue Star Growers, Inc.",Cashmere,,2026-12-07,2027-02-02,148,layoff,permanent,,https://fortress.wa.gov/esd/file/WARN
+WA,Kontoor Brands_Helly Hansen (U.S.) Inc,Sumner,,2026-12-07,2027-03-01,61,closure,permanent,,https://fortress.wa.gov/esd/file/WARN
+AL,BEST Crowd Management Inc.,Birmingham,,2026-12-08,2027-01-02,716,closure,,,https://workforce.alabama.gov/warn-list/
+CA,"Vevo, LLC",Marina Del Rey,Los Angeles,2026-12-08,2027-01-08,33,closure,permanent,51 Information,https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx
+CO,Amentum,,Pikes Peak/El Pasco,2026-12-08,2027-02-08,85,,,541330 – Engineering Services (also 541512 – Computer Systems Design Services),https://docs.google.com/spreadsheets/d/19jmo4Cwj933cmSBKV1t0zZ5O-2H5IpiLIhSH9MF8WF0
+IL,"Ideal Energy, LLC",Ursa,,2026-12-08,2026-12-04,34,layoff,,Utilities,https://apps.illinoisworknet.com/iebs/Apps/public/warn
+IL,"Ideal Energy, LLC",Crossville,,2026-12-08,2026-11-23,32,layoff,,Utilities,https://apps.illinoisworknet.com/iebs/Apps/public/warn
+IL,"Ideal Energy, LLC",Champaign,,2026-12-08,2026-11-23,56,layoff,,Utilities,https://apps.illinoisworknet.com/iebs/Apps/public/warn
+OR,"Lululemon USA, Inc","Sumner, WA",,2026-12-08,,53,layoff,,,https://ccwd.hecc.oregon.gov/Layoff/WARN
+TN,Genera Energy Inc. and Vonore Fiber Products LLC,,Monroe,2026-12-08,,177,,,,https://www.tn.gov/content/dam/tn/workforce/documents/warn/Genera-Energy-Vonore-Fiber-Products.pdf
+TX,"Summit BHC Egypt, LLC-Great Oaks Recovery Center",Egypt,Wharton,2026-12-08,2026-12-31,53,,,,https://data.texas.gov/d/8w53-c4f6
+WA,Silgan Unicep Packaging LLC,Spokane,,2026-12-08,2027-02-06,90,closure,permanent,,https://fortress.wa.gov/esd/file/WARN
+CA,"Enagic USA, Inc.",Torrance,Los Angeles,2026-12-09,2027-02-02,49,closure,permanent,48-49 Transportation and Warehousing,https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx
+CA,Sapporo U.S.A.,Escondido,San Diego,2026-12-09,2027-02-08,2,closure,permanent,42 Wholesale Trade,https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx
+IL,W.E. Hoban Company,Aurora,,2026-12-09,2027-02-05,32,closure,,Manufacturing,https://apps.illinoisworknet.com/iebs/Apps/public/warn
+WI,PyraMax Bank (North Shore Bank),Greenfield,Milwaukee,2026-12-09,2026-12-12,29,closure,,Savings Institutions,https://dwd.wisconsin.gov/sites/default/files/2026-12/2026120901.pdf
+WI,"Wantable, Inc.",Milwaukee,Milwaukee,2026-12-09,2027-02-09,196,closure,,Clothing and Clothing Accessories Retailers,https://dwd.wisconsin.gov/sites/default/files/2026-12/2026120902.pdf
+NC,iQor Holdings US LLC,Charlotte,Mecklenburg,2026-12-10,2027-02-28,536,layoff,permanent,,https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-summary-list-2026
+TN,AerCap Materials Inc.,,Shelby,2026-12-10,2027-02-07,69,,,,https://www.tn.gov/content/dam/tn/workforce/documents/warn/AerCap-Materials.pdf

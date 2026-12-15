@@ -2,9 +2,9 @@
 
 One new federal contract award listed on a FoxAPIs contract page (the largest recent ones by state, agency and industry).
 
-| File | Rows (built 2026-12-07) |
+| File | Rows (built 2026-12-15) |
 |---|---|
-| `federal-contract-awards-current.csv` | 697 |
+| `federal-contract-awards-current.csv` | 760 |
 
 **Browse it:** https://foxapis.com/contracts/
 Need one record on request, from code? [Contract award API](https://foxapis.com/api/contract-award/).
