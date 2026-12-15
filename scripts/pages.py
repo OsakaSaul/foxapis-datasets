@@ -16,6 +16,7 @@ import pathlib
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 REPO = "https://github.com/OsakaSaul/foxapis-datasets"
@@ -171,12 +172,19 @@ def details(inner: str):
 
 def status(_urls):
     found = {}
-    pages = [u for u in sitemap(f"{FP}/sitemap.xml") if re.match(rf"{FP}/status/[a-z0-9-]+$", u)]
+    # The tool pages are read from the /status/ hub: since FoxPlug T9887b (2026-12) they are noindex and no longer in its sitemap (row 5422).
+    hub = get(f"{FP}/status/")
+    pages = sorted({urllib.parse.urljoin(f"{FP}/status/", h).split("#")[0].split("?")[0].rstrip("/") for h in re.findall(r'href="([^"]+)"', hub)})
+    pages = [u for u in pages if re.match(rf"{FP}/status/[a-z0-9-]+$", u)]
     date = rf"(?:{'|'.join(MONTHS)}) \d{{1,2}}, \d{{4}}"
     unread = 0
     for url in pages:
         page = get(url)
-        tool = re.match(r"(.*?) status and incident history", title_of(page)).group(1)
+        # titles read "Is <tool> down right now?" since FoxPlug renamed them in 2026-12, "<tool> status and incident history" before
+        named = re.match(r"Is (.*?) down right now\?|(.*?) status and incident history", title_of(page))
+        if not named:
+            raise ValueError(f"status: no tool name in the title of {url}")
+        tool = named.group(1) or named.group(2)
         for block in re.findall(r'<ul class="st-list">(.*?)</ul>', page, re.S):
             for item in re.findall(r"<li>(.*?)</li>", block, re.S):
                 report = re.search(r'<a href="([^"]+)"[^>]*>Report</a>', item)
